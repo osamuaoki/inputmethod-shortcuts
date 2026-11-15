@@ -1,8 +1,8 @@
-Quick switching of input method and touchpad
-============================================
+# Quick switching of input method and touchpad
 
 This is a GNOME shell extension which allows us to set up custom keyboard
 shortcuts for:
+
 - quick switching of input method (first 10 available ones) and
 - quick switching of touchpad.
 
@@ -29,7 +29,9 @@ Due to the
 this source code was ported to standard JavaScript modules (ESM) by Álan
 Crístoffer to support GNOME 45 and after.
 
-No more compiled GSettings shipped for 45+ packages (EGO-P-006)
+## Install
+
+You can install this extension from the GNOME extension download sute https://extensions.gnome.org/extension/6066/shortcuts-to-activate-input-methods/
 
 ## Usage
 
@@ -139,15 +141,16 @@ $ gsettings get org.gnome.desktop.input-sources sources
 
 ## Development
 
-The latest development version is available at:
+### Source code
 
-* [GITHUB repository](https://github.com/osamuaoki/inputmethod-shortcuts)
-    * branch `main`: support for GNOME 45 and after (version 23, 24, ...)
-    * branch `backport43`: support for GNOME 43 - 44 (version 21)
-    * branch `backport`: support for GNOME 40 - 42 (version 20)
-GNOME site:
-* [GNOME extension download](https://extensions.gnome.org/extension/6066/shortcuts-to-activate-input-methods/)
-* [GNOME extension upload](https://extensions.gnome.org/upload) -- This describes how to use Shexli static analyzer, too.
+The latest development version of this source code can be available at:
+
+- [GITHUB repository](https://github.com/osamuaoki/inputmethod-shortcuts)
+  - branch `main`: support for GNOME 45 and after (version 23, 24, ...)
+  - branch `backport43`: support for GNOME 43 - 44 (version 21)
+  - branch `backport`: support for GNOME 40 - 42 (version 20)
+
+### Test install of this extension
 
 You can install this extension for testing locally by:
 
@@ -165,11 +168,26 @@ Afterwards, restart the GNOME shell by log-out and log-in from GUI.  You can
 also use CLI `killall gnome-shell` to log out.  This is essential process to
 get GNOME shell extension to function as expected.
 
+### Updating this extension
+
+See following resources:
+
+- [GJS A Guide to JavaScript for GNOME](https://gjs.guide)
+  - [Getting Started](https://gjs.guide/extensions/development/creating.html)
+  - [GNOME Shell Extensions Review Guidelines](https://gjs.guide/extensions/review-guidelines/review-guidelines.html)
+  - [GNOME Extension Best Practices](https://gjs.guide/extensions/review-guidelines/best-practices.html)
+- [GNOME Release Calendar](https://release.gnome.org/calendar/)
+- [GNOME extension upload site](https://extensions.gnome.org/upload) -- This describes how to use Shexli static analyzer, too.
+- Output of `gnome-shell --verion` for the current GNOME shell version on your system.
+
+### History of this extension
+
 This code was started to be based on similar GNOME shell extensions and
 previous method to switch input methods:
- - https://github.com/matthijskooijman/gnome-shell-more-keyboard-shortcuts
- - https://gitlab.com/paddatrapper/shortcuts-gnome-extension (IGNORE_AUTOREPEAT)
- - https://www.mail-archive.com/gnome-shell-list@gnome.org/msg08988.html (previous method)
+
+- https://github.com/matthijskooijman/gnome-shell-more-keyboard-shortcuts
+- https://gitlab.com/paddatrapper/shortcuts-gnome-extension (IGNORE_AUTOREPEAT)
+- https://www.mail-archive.com/gnome-shell-list@gnome.org/msg08988.html (previous method)
 
 Resulting extension code was useful and functional for me but it had many rough
 edges since this was my first javascript program without even reading its
@@ -186,8 +204,12 @@ See [Keyboard shortcut customization (Input Method)](https://osamuaoki.github.io
 and [GNOME shell extension for input methods](https://osamuaoki.github.io/en/2023/06/19/gnome-im-1/)
 for how I came to this extension.
 
-License
-=======
+As mentioned above, Álan Crístoffer updated this source for GNOME shell 45.
+
+No more compiled GSettings uploaded in the zip file for GNOME 45+ packages (EGO-P-006)
+
+## License
+
 Copyright (c) 2023-2026 Osamu Aoki <osamu@debian.org>
 
     This program is free software; you can redistribute it and/or modify
@@ -205,4 +227,3 @@ Copyright (c) 2023-2026 Osamu Aoki <osamu@debian.org>
     51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA.
 
 [GPL2+](LICENSE)
-
